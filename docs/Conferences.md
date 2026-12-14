@@ -8,6 +8,11 @@ Below is a curated list of these events, which I strive to keep updated regularl
 
 ### 🎤 Speaker / Lecturer
 
+- **World Energy Leaders' Dialogue**  
+  *Rehearsing Resilience: Preparing for What We Cannot Predict*  
+  World Energy Council  
+  **30 Nov 2026** · Paris, France
+
 - **AI for Africa**  
   *Debate*  
   Africa Sustainable Energy Centre  
@@ -253,6 +258,11 @@ National Renewable Energy Laboratory
   *Optimal Operation Scheduling of a Hybrid PV-Wind-Storage System in a Liberalized Electricity Market*  
   University of Technology Malaysia  
   **18–19 Oct 2021** · Johor Bahru, Malaysia (online)
+
+- **Energy in Debate: Energy Transition and Geopolitcs**  
+  *Moderator*
+  Future Energy Leaders Portugal; Portuguese Energy Association  
+  **30 Sep 2021** · Online
 
 - **2021 Shanghai International Conference on Wind Energy Technology & 2021 Shanghai International Summit on Innovation and Development of Offshore Wind Power Industry**  
   *Chinese Developments on Wind Offshore*
